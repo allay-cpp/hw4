@@ -6,15 +6,12 @@ int main()
 {
 	srand(time(0));
 
-	int array[3][6] = {};
-	std::cout << "Массив:\n";
-	for (int i = 0; i < 3; i++)
+	std::cout << "Массив: ";
+	int array[10] = {};
+	for (int i = 0; i < 10; i++)
 	{
-		for (int j = 0; j < 6; j++)
-		{
-			array[i][j] = rand() % 101;
-			std::cout << array[i][j] << (i < 5 ? ", " : "\n");
-		}
+		array[i] = rand() % 101;
+		std::cout << array[i] << (i < 9 ? " " : "\n");
 	}
 
 	int minArray = array[0];
@@ -34,5 +31,4 @@ int main()
 	std::cout << "Максимальный элемент: " << maxArray << std::endl;
 
 	return EXIT_SUCCESS;
-
 }
