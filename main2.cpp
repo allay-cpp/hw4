@@ -16,7 +16,7 @@ int main()
 			std::cout << array[i][j] << (i < 5 ? ", " : "\n");
 		}
 	}
-	/*
+
 	int minArray = array[0];
 	int maxArray = array[0];
 	for (int i = 1; i < 10; i++)
@@ -31,7 +31,8 @@ int main()
 		}
 	}
 	std::cout << "Минимальный элемент: " << minArray << '\n';
-	std::cout << "Максимальный элемент: " << maxArray << std::endl; */
+	std::cout << "Максимальный элемент: " << maxArray << std::endl;
 
 	return EXIT_SUCCESS;
+
 }
