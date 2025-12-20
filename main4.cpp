@@ -11,14 +11,13 @@ int main()
 	for (int i = 0; i < 10; i++)
 	{
 		array[i] = std::rand() % 101;
-		std::cout << array[i] << (i < 9 ? " " : "\n");
-		
+		std::cout << array[i] << (i < 9 ? " " : "\n");		
 	}
 	
 	int temp{};
 	for (int i = 0; i < 10; i++)
 	{
-		for (int j = 9; j >= i; j--)
+		for (int j = 9; j > i; j--)
 		{
 			if (array[j] < array[j - 1])
 			{
